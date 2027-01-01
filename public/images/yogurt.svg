@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="100%" stop-color="#ffe4e6"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#881337" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="380" cy="488" rx="165" ry="22" fill="#881337" opacity="0.12"/>
+  <g filter="url(#sh)">
+    <path d="M250 220 H510 L482 470 C479 484 467 494 452 494 H308 C293 494 281 484 278 470 Z" fill="url(#cup)"/>
+    <path d="M262 292 H498 L488 386 H272 Z" fill="#f43f5e" opacity="0.9"/>
+    <ellipse cx="380" cy="216" rx="140" ry="26" fill="#fda4af"/>
+    <ellipse cx="380" cy="208" rx="132" ry="22" fill="#ffffff"/>
+    <ellipse cx="380" cy="208" rx="112" ry="15" fill="#fecdd3"/>
+    <rect x="314" y="320" width="132" height="14" rx="7" fill="#ffffff"/>
+    <rect x="336" y="346" width="88" height="10" rx="5" fill="#ffe4e6"/>
+  </g>
+  <g transform="translate(540,420)" filter="url(#sh)">
+    <path d="M0 -42 C32 -42 52 -12 42 26 C34 52 12 66 0 70 C-12 66 -34 52 -42 26 C-52 -12 -32 -42 0 -42 Z" fill="#e11d48"/>
+    <path d="M-24 -36 L0 -54 L24 -36 L10 -24 L0 -32 L-10 -24 Z" fill="#16a34a"/>
+    <circle cx="-14" cy="-2" r="3" fill="#fecdd3"/>
+    <circle cx="12" cy="8" r="3" fill="#fecdd3"/>
+    <circle cx="-4" cy="26" r="3" fill="#fecdd3"/>
+    <circle cx="18" cy="34" r="3" fill="#fecdd3"/>
+    <circle cx="-16" cy="40" r="3" fill="#fecdd3"/>
+  </g>
+</svg>
